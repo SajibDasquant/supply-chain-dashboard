@@ -11,7 +11,7 @@ An interactive browser-based dashboard for visualizing supply chain KPIs — bui
 
 ## Live Demo
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sajibdasquant-supply-chain-dashboard-dashboard-streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sajibdasquant-supply-chain-dashboard-dashboard.streamlit.app)
 
 ---
 
